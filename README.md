@@ -1,3 +1,5 @@
+> **Archived.** This project is now part of [AI-Coach](https://github.com/rishika1099/AI-Coach), where it is developed further. Its code, results and history are in [`sources/Just-Ask-Coach-Query-SQL-Translation`](https://github.com/rishika1099/AI-Coach/tree/main/sources/Just-Ask-Coach-Query-SQL-Translation).
+
 # AI Coach
 
 A full-stack natural language to SQL to visualization pipeline for elite sports performance analytics.
