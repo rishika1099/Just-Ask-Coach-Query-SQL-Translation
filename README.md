@@ -1,4 +1,4 @@
-> **Archived.** This project is now part of [AI-Coach](https://github.com/rishika1099/AI-Coach), where it is developed further. Its code, results and history are in [`sources/Just-Ask-Coach-Query-SQL-Translation`](https://github.com/rishika1099/AI-Coach/tree/main/sources/Just-Ask-Coach-Query-SQL-Translation).
+> **Archived.** This project is now part of [Athlete-Training-Assistant](https://github.com/rishika1099/Athlete-Training-Assistant), where it is developed further. Its code, results and history are in [`sources/Just-Ask-Coach-Query-SQL-Translation`](https://github.com/rishika1099/Athlete-Training-Assistant/tree/main/sources/Just-Ask-Coach-Query-SQL-Translation).
 
 # AI Coach
 
